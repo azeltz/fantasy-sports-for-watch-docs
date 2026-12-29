@@ -1,6 +1,6 @@
 # SimpleSports Privacy Policy
 
-Last updated: December 19, 2026
+Last updated: December 28, 2026
 
 Overview
 
@@ -27,6 +27,10 @@ On your device:
 • League IDs, Sleeper usernames, favorites, and app preferences are stored in UserDefaults and App Group shared containers (for communication between the iPhone app, Watch app, widgets, and complications).
 • Score changes of your fantasy matchups are stored on your device, so a finished matchup can be replayed.
 
+In your own iCloud:
+
+• Your teams, leagues, followed players, and settings (iCloud key-value storage), and your ESPN and Yahoo sign-ins (iCloud Keychain), so your devices match. This is in your own iCloud account: we can't see it. Turn it off in Settings › iCloud Sync, where you can also delete it from iCloud.
+
 On our server (only if you use Live Activities for fantasy matchups):
 
 To keep Live Activities on your Lock Screen and Dynamic Island up to date while the App isn't open, our server keeps a small amount of information about each matchup you are following:
@@ -47,6 +51,9 @@ The App communicates with the following third-party services to retrieve scores 
 • Public scoreboards (such as ESPN's): The App asks them for scores, schedules, and standings. Your fantasy accounts and sign-in details are not part of these requests. As with any internet request, the provider can see your IP address.
 • Cloudflare Workers (fantasy​-watch​-backend​.amiracle​.workers​.dev): Our server, hosted on Cloudflare. It relays league data requests to ESPN and Sleeper for the widgets, complications, and the Offload Processing setting; for those requests your ESPN authentication tokens pass through it to ESPN and are not stored. It also keeps Live Activities up to date as described above, using ESPN's and Sleeper's public data. Cloudflare may keep short-lived operational logs of requests.
 • Apple Push Notification service: Used to deliver Live Activity updates to your device.
+• Apple iCloud: Keeps your teams, leagues, settings, and sign-ins the same on your own devices, as described above.
+• Hugging Face (huggingface.co): Only if you choose to download the Announcer voice, the App gets the voice's files from there. As with any internet request, they can see your IP address; nothing about you, your teams, or your leagues is sent. The voice then runs on your device.
+• Apple Weather: If you turn on weather for games, the App asks Apple for the weather at the stadium. Your own location is never used.
 
 Data Sharing
 
@@ -54,7 +61,7 @@ We do not sell, rent, trade, or share your personal data with any third parties.
 
 Data Retention and Deletion
 
-Uninstalling the App removes the data it stored on your device, including your Sleeper username, league IDs, favorites, and preferences. iOS can keep Keychain items, such as your ESPN and Yahoo tokens, after an app is removed: to delete them, sign out of ESPN and Yahoo in the App's settings before uninstalling. Any Live Activity information on our server is deleted automatically within the periods above.
+Uninstalling the App removes the data it stored on your device, including your Sleeper username, league IDs, favorites, and preferences. iOS can keep Keychain items, such as your ESPN and Yahoo tokens, after an app is removed: to delete them, sign out of ESPN and Yahoo in the App's settings before uninstalling. What iCloud Sync keeps in your iCloud stays there for your other devices; to delete it, use Delete from iCloud in Settings › iCloud Sync before uninstalling. Any Live Activity information on our server is deleted automatically within the periods above.
 
 You can also clear your ESPN, Yahoo, or Sleeper sign-in from within the App's settings at any time without uninstalling.
 

@@ -60,7 +60,7 @@ Football (NFL), basketball (NBA), baseball (MLB), and hockey (NHL) on ESPN; foot
 In the iPhone app, swipe left on any league in the Leagues list to delete it.
 
 **How do I delete all my data?**
-Uninstalling the app removes all stored data from your iPhone and Watch, including credentials, league IDs, and preferences. You can also sign out of ESPN or disconnect Sleeper from within the app at any time.
+Sign out of ESPN and Yahoo in the app's settings, use **Delete from iCloud** in Settings › iCloud Sync if you use it, then uninstall the app. You can also sign out of ESPN or Yahoo, or disconnect Sleeper, at any time.
 
 **The app says "Add leagues on iPhone and sync." What do I do?**
 Open the iPhone companion app, sign in to ESPN or Sleeper, add your leagues, and they will sync to your Watch automatically.
